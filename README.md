@@ -15,7 +15,7 @@ original and follow the usual topics of university courses in these two subjects
 
 | Model | Setting | Problems run | Fully correct | Quantities correct |
 |---|---|---|---|---|
-| qwen3:0.6b-fp16 | Ollama, thinking off | 100 (one per template) | 0 / 100 | 1 / 181 (0.6%) |
+| qwen3:0.6b-fp16 | Ollama, thinking off | 9,997 | 17 / 9,997 (0.17%) | 195 / 18,263 (1.07%) |
 
 Details in [`results/`](results/README.md).
 
